@@ -1,0 +1,130 @@
+body{ background-color: dimgray;
+color: rgb(0, 0, 0);
+font-family: 'Times New Roman', Times, serif;
+text-align: right;
+padding: 0%;
+box-shadow: 10;
+margin: 5%;
+font-size: larger;
+/* font families have backup fonts in the commas */
+
+} 
+
+
+
+header{
+
+background-color: antiquewhite ;
+text-align: center;
+padding: 20px;
+box-shadow: 2px 2px 4px black;
+
+}
+footer{
+background-color: antiquewhite ;
+text-align: left;
+padding: 20px;
+box-shadow: 2px 2px 4px black;
+
+}
+section{
+background-color: antiquewhite;
+margin: 20px;
+padding: 15px;
+color: rgb(0, 0, 0);
+text-align: center;
+border-radius: 8px;
+box-shadow: 2px 2px 4px
+black;}
+
+
+/* can use color names, code, or 3 letter coordinates */
+h1{color: rgb(203, 67, 4);
+text-align: center;}
+
+h2{
+text-align: center;
+color: black;
+
+}
+a{
+
+color: rgb(0, 106, 255);
+ /*following makes it so hyperlinks dont have underlines   */
+text-decoration: none;
+
+}
+/* if your cursor is over link it changes to settings below */
+a:hover{color: aqua;
+text-decoration: underline;}
+
+
+.content-image{ 
+box-shadow: 2px 2px 4px black;
+}
+#intro{
+    text-align: left;
+float: left;
+margin-left: 0px;
+;
+}
+#intro2{
+    text-align: left;
+float: left;
+margin-left: 0px;
+;
+}
+#vamp{
+width: 600px;
+border-style: solid;
+border-radius: 8px;
+box-shadow: 2px 2px 4px;
+margin-right: 40px;
+
+}
+
+/* 
+table{
+
+width: 500px;
+
+
+}
+table{
+
+border: 1px dotted antiquewhite;
+
+}
+
+th{
+    border: 1px dotted antiquewhite;
+}
+
+td{
+border-collapse: collapse;
+border: 1px dotted antiquewhite;
+} */
+
+
+/* can also use commas to style everything at once table, th, td */
+
+table, td, th{ 
+width: 500px;
+border-collapse: collapse;
+border: 1px dotted antiquewhite;
+padding: 20px;
+}
+/* the follwoing makes rows different colors */
+tr:nth-child(even){
+
+
+background-color: rgb(184, 98, 98);
+
+}
+
+tr:nth-child(odd){
+
+
+background-color: rgb(112, 163, 225);
+
+}
